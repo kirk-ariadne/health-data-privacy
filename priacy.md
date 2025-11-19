@@ -4,7 +4,7 @@ ASCS — Privacy Statement / Privacy Policy
 
 Last updated: 19 November 2025
 Owner: Goran (ASCS Project Lead & Developer)
-Contact: E-Mail wird im Formular eingetragen
+Contact: (see formular)
 Website: https://github.com/kirk-ariadne
 
 ⸻
